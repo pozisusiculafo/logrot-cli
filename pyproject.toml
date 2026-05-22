@@ -1,0 +1,7 @@
+[project]
+name = "logrot-cli"
+version = "0.1.0"
+description = "Size-based nginx log rotation with gzip archives."
+authors = [{ name = "Tobias Hofmann" }]
+requires-python = ">=3.10"
+dependencies = []
